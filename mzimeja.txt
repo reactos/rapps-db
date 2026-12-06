@@ -1,13 +1,13 @@
 [Section]
 Name = MZ-IME Japanese Input (mzimeja)
-Version = 1.0.1.2
+Version = 1.0.1.7
 License = Freeware
 Description = (For Japanese only) MZ-IME Japanese Input (mzimeja) is one of the free IMEs (Input Method Editors) that enable Japanese input on Japanese ReactOS. NOTICE: This package has been integrated into "ReactOS JPN Package".
 Category = 12
 URLSite = https://katahiromz.fc2.page/mzimeja/
-URLDownload = https://github.com/katahiromz/mzimeja/releases/download/v1.0.1.2/mzimeja-1.0.1.2-setup.exe
-SHA1 = b80ea2df63c9bb0a274b66497a77db086a535997
-SizeBytes = 2106672
+URLDownload = https://github.com/katahiromz/mzimeja/releases/download/v1.0.1.7/mzimeja-1.0.1.7-setup.exe
+SHA1 = cb10cc710c0f4c55ebbb8a0d18af6028a21e3773
+SizeBytes = 2128240
 Icon = lang.ico
 
 [Section.0411]
